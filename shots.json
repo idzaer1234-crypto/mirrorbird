@@ -1,0 +1,6 @@
+[
+  { "name": "1-sunroom.jpg", "query": "?shot=sunroom" },
+  { "name": "2-harbor.jpg", "query": "?shot=harbor" },
+  { "name": "3-observatory.jpg", "query": "?shot=observatory" },
+  { "name": "4-complete.jpg", "query": "?shot=complete" }
+]
